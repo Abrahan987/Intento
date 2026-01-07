@@ -1,0 +1,7 @@
+node_modules
+npm-debug.log
+/sessions/
+/creds.json
+/pre-key-*.json
+/sender-key-*.json
+/session-*.json
